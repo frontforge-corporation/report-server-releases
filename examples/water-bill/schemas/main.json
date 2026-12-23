@@ -12,7 +12,8 @@
       "additionalProperties": false,
       "properties": {
         "name": { "type": "string", "title": "Customer" },
-        "addressLines": { "type": "array", "title": "Postal address", "items": { "type": "string" } }
+        "addressLines": { "type": "array", "title": "Postal address", "items": { "type": "string" } },
+        "dpid": { "type": "string", "title": "DPID", "description": "Australia Post's 8-digit Delivery Point Identifier, from address matching: the address block's barcode. Without one, no barcode." }
       }
     },
     "account": {

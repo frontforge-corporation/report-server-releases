@@ -7,7 +7,7 @@ Small programs that show how an application talks to Frontforge Report Server th
 | [`dotnet/`](dotnet/) | C# | .NET 10 SDK |
 | [`python/`](python/) | Python | Python 3.9 or later |
 | [`go/`](go/) | Go | Go 1.22 or later |
-| [`node/`](node/) | TypeScript | Node.js 22.18 or later |
+| [`node/`](node/) | TypeScript | Node.js 26.15.1 or later |
 
 Each uses only its language's own HTTP client and JSON support: no SDK, and no packages at run time. Copy the one you need into your application and change it as you like: they are under the MIT licence ([`LICENSE`](LICENSE)).
 

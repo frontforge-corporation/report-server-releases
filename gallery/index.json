@@ -6,10 +6,10 @@
       "id": "water-bill",
       "title": "Water bill",
       "description": "A quarterly residential water and wastewater bill. It shows an account summary, usage charts against the regional average, meter readings and charges by service, with a tear-off payment slip at the foot of the last page.",
-      "rfml": "0.1",
+      "rfml": "0.4",
       "file": "water-bill.zip",
-      "size": 13689,
-      "sha256": "9e970bcdbf7cabb1ff28c1b441c4d530555f9edfedce97d455b701a71b8f9dbf",
+      "size": 13826,
+      "sha256": "46bdf669df8be7a6892a1c4df49b5ecf28b0c55a0ed77cdfee09d341ec1264e6",
       "category": "billing",
       "level": "advanced"
     },
@@ -19,8 +19,8 @@
       "description": "A business customer's statement of account across several properties. It lists every bill and payment with a running balance that carries across pages, and shows the opening and closing balances and what is owing by age.",
       "rfml": "0.1",
       "file": "account-statement.zip",
-      "size": 11961,
-      "sha256": "21bdfaff6f61d8b0e96941f1a51f42902a2d7f59b345fcd14e231c7ee38d61d5",
+      "size": 11959,
+      "sha256": "9f5e114e1d73b66192079008fcf4699b042889ddf7ce9b2bed96097ad9a31d04",
       "category": "billing",
       "level": "intermediate"
     },
@@ -30,8 +30,8 @@
       "description": "A one-page A4 tax invoice to a builder for a new water connection and meter. It shows line items with GST per line and a discount, the subtotal, GST and total, payment terms, and a QR code that opens the online payment page.",
       "rfml": "0.1",
       "file": "works-invoice.zip",
-      "size": 8449,
-      "sha256": "8b7b01724f49e3921f0f7071d6f230a8b2ddd61864bce903024c6e4c99080fbb",
+      "size": 8450,
+      "sha256": "e590f3534c4be6f2826db22337b7a5fe502e0324b40b8f54d148c069240a3696",
       "category": "billing",
       "level": "intermediate"
     },
@@ -42,7 +42,7 @@
       "rfml": "0.1",
       "file": "customer-letter.zip",
       "size": 7847,
-      "sha256": "f9ad7ce57dbcbdd46881afb073c18464419680724355bfaeca20be50093f4b0f",
+      "sha256": "da6a34fd86654e9e5517f7b726798bd49c47c6736d773f3ddd4678ba42be5fe9",
       "category": "letters",
       "level": "starter"
     },
@@ -53,7 +53,7 @@
       "rfml": "0.1",
       "file": "operations-dashboard.zip",
       "size": 10047,
-      "sha256": "e514523de620008fc22ee8cd495bdd2a1a5025a615a4628e51b207ad9aa59051",
+      "sha256": "a7540945603d550211553832769f32a344a0bac88bd0ef49aeb64319bfa148c9",
       "category": "operations",
       "level": "advanced"
     },
@@ -63,8 +63,8 @@
       "description": "Larkmere Water's quarterly meter readings for the field operations team, on A4 landscape. A contents page of zones, then every reading grouped by zone with subtotals and a grand total, and unusual readings flagged.",
       "rfml": "0.1",
       "file": "meter-readings.zip",
-      "size": 9676,
-      "sha256": "95d5b0f994befb2309de384e799c5465fec88f2aac98b04619ea5364a21accf7",
+      "size": 9674,
+      "sha256": "de460a48f2382460237403bc22dd150b733cff5bf95b88da34d65bc859ac91ca",
       "category": "operations",
       "level": "intermediate"
     },
@@ -74,8 +74,8 @@
       "description": "Larkmere Water's certificate that a backflow prevention device was tested, one landscape A4 page per device. Each shows the property, device, result and next test or re-test date, signature lines, and a QR code to verify it.",
       "rfml": "0.1",
       "file": "backflow-certificate.zip",
-      "size": 7822,
-      "sha256": "a11156e915e508421494e8e00406fd3a45165c34264dfae595b26ac9d6b7c43b",
+      "size": 7821,
+      "sha256": "9633c9af970a48cf5fa2fc52b4d5951ff779cd993b9d5bd2c09c76fcd758b06e",
       "category": "certificates",
       "level": "intermediate"
     },
@@ -85,8 +85,8 @@
       "description": "A 4 × 6 inch shipping label for meters and parts sent from Larkmere Water's depot to a field crew, one page per parcel. Each shows the from and to addresses, parcel n of N, weight and contents, a Code 128 barcode and a DataMatrix code, and a FRAGILE or HANDLE WITH CARE stamp when the parcel needs it.",
       "rfml": "0.2",
       "file": "parts-label.zip",
-      "size": 6141,
-      "sha256": "3f5c2cfaf5e6cb80ecc0429f884cf7998c3df9d51b078dc8953ac34c452e65a8",
+      "size": 6140,
+      "sha256": "d29818199ae6584e25cbeb21f9fc8573d8eb8048b6cea94eb95436adb77d0f30",
       "category": "labels",
       "level": "starter"
     },
@@ -97,7 +97,7 @@
       "rfml": "0.1",
       "file": "fieldbook-user-guide.zip",
       "size": 15212,
-      "sha256": "cfc140f14dec028d3b76a71f62bf6eb193ee7b7940f5f9c613fdc3908359a354",
+      "sha256": "303d0006575fbc0adbec27464d367d88a677e2867e7ee4079379167c80481bb6",
       "category": "documentation",
       "level": "advanced"
     },
@@ -107,8 +107,8 @@
       "description": "Quillmont Software's release notes for Fieldbook, newest version first from the data. Each change has a New, Improved, Fixed, Security or Deprecated badge coloured by a conditional style and a link to its issue; a contents list links to each version, and a known issues box appears when there are any.",
       "rfml": "0.2",
       "file": "fieldbook-release-notes.zip",
-      "size": 8174,
-      "sha256": "752652f95f8c33ae96ac46c30fc74cf0876d31d630c49ffef76e1f8cf1bf9fa9",
+      "size": 8175,
+      "sha256": "bd807997a840b7d90b53736a0b254b55415a213851e0e3149de9e57fdce735de",
       "category": "documentation",
       "level": "intermediate"
     },
@@ -119,7 +119,7 @@
       "rfml": "0.2",
       "file": "fieldbook-quick-start.zip",
       "size": 10937,
-      "sha256": "f36635c1e81f00db39ece5222c32268a68b2f023a79bb0f1d6a9266020915229",
+      "sha256": "a9d3e074ee7d695fc1f894a00a620efd288f3470acf9731df5981c4f25386e10",
       "category": "documentation",
       "level": "intermediate"
     },
@@ -130,7 +130,7 @@
       "rfml": "0.2",
       "file": "course-certificate.zip",
       "size": 8263,
-      "sha256": "c30b8f802a29cce1560d28e55ef3d4a7294561dc00c5bee1ea694f790ca1e6cc",
+      "sha256": "e905c46a9084437d963f616ad89ff2c7defc0607babffe805682ee18fe085776",
       "category": "certificates",
       "level": "starter"
     },
@@ -140,8 +140,8 @@
       "description": "Ostrand & Pell's monthly management pack on A4, for a month and a region you pick. Four KPI tiles that turn red when a target is missed, revenue against budget, utilisation and pipeline charts, fees by region and service line in a matrix, the pipeline and active projects, and each region's commentary. In the HTML viewer, regions open to their projects and projects to their notes.",
       "rfml": "0.2",
       "file": "management-pack.zip",
-      "size": 17255,
-      "sha256": "906673407a2620b1238788721513e7e7c38e795c83c8fd00762402e366074b20",
+      "size": 17253,
+      "sha256": "634c15463e03db524453035e444017d11e4dfe2eacba5ae3cb2eb2e89876cea1",
       "category": "internal",
       "level": "advanced"
     },
@@ -152,7 +152,7 @@
       "rfml": "0.2",
       "file": "expense-claim.zip",
       "size": 9278,
-      "sha256": "992224ae1aebe2e4ca6f355a2356bdaedaa58efc38b960af2cb67919bdad281a",
+      "sha256": "6fb6e1e5b98952fd973dfff839689a4bea562284c76344c7273df2c4530dfd05",
       "category": "internal",
       "level": "starter"
     },
@@ -163,7 +163,7 @@
       "rfml": "0.2",
       "file": "purchase-order.zip",
       "size": 10209,
-      "sha256": "4c8c0ed4085a37195929ed0bb7de91ff3f3c7986fcb433d76ab71353916e86fb",
+      "sha256": "0c3c964b0147c51e52e86eb937b7324ab41eb4dd115aad19e166457890073ffd",
       "category": "internal",
       "level": "intermediate"
     },
@@ -173,8 +173,8 @@
       "description": "A fortnight's roster and timesheet for one Ostrand & Pell team on a single A4 landscape page: a matrix of staff by day with the hours in each cell, overtime, annual leave, personal leave and weekends coloured by conditional styles, totals for each person and each day, summary tiles and a legend.",
       "rfml": "0.2",
       "file": "staff-roster.zip",
-      "size": 7052,
-      "sha256": "05272c23f6323f2058b46faa6c90ce3667b580884fd7724e06198485616185c7",
+      "size": 7053,
+      "sha256": "5df44a2523a145fb0fdb9819571996485ae3f0c0c3343e01ad761792123cd097",
       "category": "internal",
       "level": "intermediate"
     }

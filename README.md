@@ -16,7 +16,7 @@ This repository holds what's public, as source: the setup that runs each release
 
 ## The Community edition
 
-Frontforge Report Server is free to download and run as the Community edition: up to 5 templates, 1 sub-report per template and 3 designer seats. Every install needs a licence, and the Community licence is free and never expires: get one at <https://myaccount.frontforge.com/community> with your email address. A paid licence lifts those limits and adds the features of the paid editions. The licence is checked offline, on your server.
+Frontforge Report Server is free to download and run as the Community edition: up to 10 templates, 1 sub-report per template, 2 environments (such as dev and prod, with promotion between them) and 3 designer seats. Every install needs a licence, and the Community licence is free and never expires: get one at <https://myaccount.frontforge.com/community> with your email address. A paid licence lifts those limits and adds the features of the paid editions. The licence is checked offline, on your server.
 
 Community is used under the Frontforge Report Server Community Licence. Each release carries it as `LICENSE`, and the setup wizard shows it and asks you to accept it. In short: you may use Community, commercial use included, and render documents for your own customers from your own applications. You may not get around its limits, give anyone outside your organisation the studio or template management as a hosted service, or redistribute it. The licence itself is what applies.
 

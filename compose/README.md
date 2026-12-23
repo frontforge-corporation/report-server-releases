@@ -1,6 +1,6 @@
-# Frontforge Report Server 0.10.0 with Docker Compose
+# Frontforge Report Server 1.0.0-rc.1 with Docker Compose
 
-This folder runs Frontforge Report Server 0.10.0 on one machine. You need Docker with Compose v2 (`docker compose version`) and git. The image is `ghcr.io/frontforge-corporation/report-server:0.10.0`, for amd64 and arm64.
+This folder runs Frontforge Report Server 1.0.0-rc.1 on one machine. You need Docker with Compose v2 (`docker compose version`) and git. The image is `ghcr.io/frontforge-corporation/report-server:1.0.0-rc.1`, for amd64 and arm64.
 
 ## Start it
 
@@ -25,7 +25,7 @@ Then open `http://localhost:43123/setup` and enter the code. The setup wizard as
 
 ## Which release
 
-The repository's `main` branch is the newest release, `release/<x.y>` (such as `release/0.10`) the newest release of that line, and each release is a tag, `v<version>`. This folder is the same in each: only the version it runs differs.
+The repository's `main` branch is the newest stable release, `release/<x.y>` the newest release of that line, and each release is a tag, `v<version>`. This folder is the same in each: only the version it runs differs. A release candidate (a version such as `1.0.0-rc.1`) is never on `main`: to try one, check out its tag, or its line's branch while it is that line's newest.
 
 ## The add-ons
 

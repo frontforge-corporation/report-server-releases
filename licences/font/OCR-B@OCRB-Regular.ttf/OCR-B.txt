@@ -1,0 +1,45 @@
+OCR-B (OCRB-Regular.ttf), the regular style of Matthew Skala's OCR fonts,
+version 0.3.1 (2021-03-30): OCRB.ttf from ocr-0.3.1.zip,
+https://tsukurimashou.org/files/ocr-0.3.1.zip, linked from
+https://tsukurimashou.org/ocr.php.en. The file is unmodified; its own name
+table calls the family "OCR B".
+
+Provenance
+
+1. Norbert Schwarz (Ruhr-Universitaet Bochum) wrote the Metafont definitions
+   of OCR-B, dated 1986 to 2010, distributed on CTAN as fonts/ocr-b
+   (https://ctan.org/pkg/ocr-b). The typeface itself was designed by Adrian
+   Frutiger (ISO 1073-2).
+2. Matthew Skala translated them to MetaType1 in 2011 and builds the
+   TrueType, OpenType and PostScript fonts from them; 0.3.1 is his release
+   of 2021-03-30.
+
+Norbert Schwarz's permission, from the README of CTAN's fonts/ocr-b
+(https://tug.ctan.org/fonts/ocr-b/README), verbatim:
+
+     To my knowledge, the original typeface for OCR-B was developed by
+     Adrian Frutiger.  In Germany there even exists an industrial
+     standard - DIN ????? - that describes the typefaces.  Based on such
+     material the input has been developed.  I cannot speak to the legal
+     consequences of these.
+
+     As far as the digitization in METAFONT input which I have
+     developed, you may freely use, modify, and/or distribute any of
+     these files or the resulting fonts, without limitation.  A previous
+     release of ocr-b only granted rights for non-commercial use; that
+     restriction is now lifted.
+
+The same grant heads each of his source files in the 0.3.1 zip
+(msk-ocrb10.mp, msk-ocrbdef.mp):
+
+  % Copyright 1995, 2010 Norbert Schwarz
+  % You may freely use, modify and/or distribute this file, without limitation.
+
+Matthew Skala's statement, from https://tsukurimashou.org/ocr.php.en:
+
+  They are available for free use, including in commercial
+  applications; my own contributions are public domain, and others have
+  licensed their copyright claims.
+
+and from the package's documentation (ocr.pdf, ocr.tex in the zip): "I make
+no copyright claim on these fonts myself."

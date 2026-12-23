@@ -10,7 +10,8 @@ Frontforge Report Server is proprietary software (see LICENSE). It ships the thi
 | (MIT OR Apache-2.0) AND Unicode-3.0 | 1 |
 | (MPL-2.0 OR Apache-2.0) | 1 |
 | 0BSD OR MIT OR Apache-2.0 | 1 |
-| Apache-2.0 | 36 |
+| Apache-2.0 | 41 |
+| Apache-2.0 AND BSD-3-Clause | 5 |
 | Apache-2.0 AND BSD-3-Clause AND MIT AND MPL-2.0 | 1 |
 | Apache-2.0 AND MIT | 1 |
 | Apache-2.0 OR BSL-1.0 | 1 |
@@ -26,17 +27,18 @@ Frontforge Report Server is proprietary software (see LICENSE). It ships the thi
 | BSD-3-Clause/MIT | 1 |
 | CC0-1.0 | 1 |
 | CC0-1.0 OR MIT-0 OR Apache-2.0 | 1 |
-| ISC | 2 |
-| MIT | 165 |
+| ISC | 1 |
+| LicenseRef-OCR-B | 1 |
+| MIT | 170 |
 | MIT AND BSD-3-Clause | 2 |
-| MIT OR Apache-2.0 | 118 |
+| MIT OR Apache-2.0 | 117 |
 | MIT OR Apache-2.0 OR LGPL-2.1-or-later | 2 |
 | MIT OR Apache-2.0 OR Zlib | 2 |
 | MIT OR Zlib OR Apache-2.0 | 2 |
 | MIT-0 | 1 |
-| MIT/Apache-2.0 | 8 |
-| MPL-2.0 | 12 |
-| OFL-1.1 | 12 |
+| MIT/Apache-2.0 | 7 |
+| MPL-2.0 | 11 |
+| OFL-1.1 | 11 |
 | Unicode-3.0 | 18 |
 | Unlicense OR MIT | 6 |
 | Zlib | 3 |
@@ -45,12 +47,13 @@ Frontforge Report Server is proprietary software (see LICENSE). It ships the thi
 ### Conditions
 
 - **Apache-2.0**: A distribution includes the licence text and any NOTICE file the component ships (`cargo xtask licences --texts <dir>` collects them).
+- **LicenseRef-OCR-B**: The OCR-B font (fonts/OCRB-Regular.ttf), Matthew Skala's 0.3.1 conversion of Norbert Schwarz's Metafont definitions: Schwarz lets anyone use, modify and distribute his files and the fonts made from them without limitation, and Skala's contributions are public domain (fonts/licences/OCR-B.txt). No SPDX identifier matches these terms; the font is bundled unmodified, with that file.
 - **MPL-2.0**: File-level copyleft: we ship these components unmodified. If a file under MPL-2.0 is ever changed, that file's source must be made available under MPL-2.0.
 - **OFL-1.1**: The fonts are bundled unmodified, under their own names, with their licence texts (fonts/licences/); they may not be sold on their own.
 
 ## Rust crates
 
-251 components, linked into renderd, the browser engine (WebAssembly) and the rfml command line.
+252 components, linked into renderd, the browser engine (WebAssembly) and the rfml command line.
 
 | Name | Version | Licence |
 |---|---|---|
@@ -84,8 +87,8 @@ Frontforge Report Server is proprietary software (see LICENSE). It ships the thi
 | bytes | 1.12.1 | MIT |
 | cfg-if | 1.0.5 | MIT OR Apache-2.0 |
 | chrono | 0.4.45 | MIT OR Apache-2.0 |
-| clap | 4.6.7 | MIT OR Apache-2.0 |
-| clap_builder | 4.6.7 | MIT OR Apache-2.0 |
+| clap | 4.6.10 | MIT OR Apache-2.0 |
+| clap_builder | 4.6.10 | MIT OR Apache-2.0 |
 | clap_lex | 1.1.1 | MIT OR Apache-2.0 |
 | codepage-437 | 0.1.0 | MIT |
 | color_quant | 1.1.0 | MIT |
@@ -105,7 +108,7 @@ Frontforge Report Server is proprietary software (see LICENSE). It ships the thi
 | encoding_rs | 0.8.42 | (Apache-2.0 OR MIT) AND BSD-3-Clause |
 | equivalent | 1.0.3 | Apache-2.0 OR MIT |
 | errno | 0.3.14 | MIT OR Apache-2.0 |
-| fancy-regex | 0.19.2 | MIT |
+| fancy-regex | 0.20.2 | MIT |
 | fdeflate | 0.3.7 | MIT OR Apache-2.0 |
 | fixed_decimal | 0.7.3 | Unicode-3.0 |
 | flate2 | 1.1.10 | MIT OR Apache-2.0 |
@@ -117,14 +120,13 @@ Frontforge Report Server is proprietary software (see LICENSE). It ships the thi
 | fontconfig-parser | 0.5.8 | MIT |
 | fontdb | 0.23.0 | MIT |
 | form_urlencoded | 1.2.2 | MIT OR Apache-2.0 |
-| fraction | 0.17.0 | MIT OR Apache-2.0 |
 | futures-core | 0.3.34 | MIT OR Apache-2.0 |
 | futures-task | 0.3.34 | MIT OR Apache-2.0 |
 | futures-util | 0.3.34 | MIT OR Apache-2.0 |
 | getrandom | 0.3.4 | MIT OR Apache-2.0 |
 | getrandom | 0.4.3 | MIT OR Apache-2.0 |
 | gif | 0.14.2 | MIT OR Apache-2.0 |
-| harfrust | 0.15.0 | MIT |
+| harfrust | 0.16.2 | MIT |
 | hashbrown | 0.17.1 | MIT OR Apache-2.0 |
 | heck | 0.5.0 | MIT OR Apache-2.0 |
 | http | 1.5.0 | MIT OR Apache-2.0 |
@@ -152,18 +154,20 @@ Frontforge Report Server is proprietary software (see LICENSE). It ships the thi
 | indexmap | 2.14.2 | Apache-2.0 OR MIT |
 | is_terminal_polyfill | 1.70.2 | MIT OR Apache-2.0 |
 | itoa | 1.0.18 | MIT OR Apache-2.0 |
-| jiff | 0.2.42 | Unlicense OR MIT |
-| jiff-core | 0.1.4 | Unlicense OR MIT |
-| jiff-tzdb | 0.1.9 | Unlicense OR MIT |
+| jiff | 1.1.1 | Unlicense OR MIT |
+| jiff-core | 1.1.1 | Unlicense OR MIT |
+| jiff-tzdb | 1.0.0 | Unlicense OR MIT |
 | js-sys | 0.3.106 | MIT OR Apache-2.0 |
-| jsonschema | 0.60.2 | MIT |
-| jsonschema-regex | 0.60.2 | MIT |
-| jsonschema-value | 0.60.2 | MIT |
+| jsonschema | 0.65.0 | MIT |
+| jsonschema-graph | 0.65.0 | MIT |
+| jsonschema-regex | 0.65.0 | MIT |
+| jsonschema-value | 0.65.0 | MIT |
 | krilla | 0.8.2 | MIT OR Apache-2.0 |
 | krilla-svg | 0.8.1 | MIT OR Apache-2.0 |
 | kurbo | 0.13.1 | Apache-2.0 OR MIT |
 | libc | 0.2.191 | MIT OR Apache-2.0 |
 | libm | 0.2.16 | MIT |
+| libmimalloc-sys | 0.1.49 | MIT |
 | litemap | 0.8.3 | Unicode-3.0 |
 | lock_api | 0.4.14 | MIT OR Apache-2.0 |
 | log | 0.4.34 | MIT OR Apache-2.0 |
@@ -171,6 +175,7 @@ Frontforge Report Server is proprietary software (see LICENSE). It ships the thi
 | memchr | 2.8.3 | Unlicense OR MIT |
 | memmap2 | 0.9.11 | MIT OR Apache-2.0 |
 | micromap | 0.3.0 | MIT |
+| mimalloc | 0.1.52 | MIT |
 | mime | 0.3.17 | MIT OR Apache-2.0 |
 | miniz_oxide | 0.8.9 | MIT OR Zlib OR Apache-2.0 |
 | miniz_oxide | 0.9.1 | MIT OR Zlib OR Apache-2.0 |
@@ -178,7 +183,6 @@ Frontforge Report Server is proprietary software (see LICENSE). It ships the thi
 | nix | 0.31.3 | MIT |
 | num | 0.4.3 | MIT OR Apache-2.0 |
 | num-bigint | 0.4.8 | MIT OR Apache-2.0 |
-| num-cmp | 0.1.0 | MIT/Apache-2.0 |
 | num-complex | 0.4.6 | MIT OR Apache-2.0 |
 | num-integer | 0.1.47 | MIT OR Apache-2.0 |
 | num-iter | 0.1.46 | MIT OR Apache-2.0 |
@@ -192,7 +196,7 @@ Frontforge Report Server is proprietary software (see LICENSE). It ships the thi
 | pdf-writer | 0.15.0 | MIT OR Apache-2.0 |
 | percent-encoding | 2.3.2 | MIT OR Apache-2.0 |
 | pico-args | 0.5.0 | MIT |
-| pin-project-lite | 0.2.17 | Apache-2.0 OR MIT |
+| pin-project-lite | 0.2.19 | Apache-2.0 OR MIT |
 | png | 0.18.1 | MIT OR Apache-2.0 |
 | polycool | 0.4.0 | MIT OR Apache-2.0 |
 | portable-atomic | 1.15.0 | Apache-2.0 OR MIT |
@@ -204,29 +208,29 @@ Frontforge Report Server is proprietary software (see LICENSE). It ships the thi
 | r-efi | 5.3.0 | MIT OR Apache-2.0 OR LGPL-2.1-or-later |
 | r-efi | 6.0.0 | MIT OR Apache-2.0 OR LGPL-2.1-or-later |
 | read-fonts | 0.39.2 | MIT OR Apache-2.0 |
-| read-fonts | 0.46.0 | MIT OR Apache-2.0 |
+| read-fonts | 0.47.0 | MIT OR Apache-2.0 |
 | redox_syscall | 0.5.18 | MIT |
 | ref-cast | 1.0.27 | MIT OR Apache-2.0 |
-| referencing | 0.60.2 | MIT |
-| regex | 1.13.1 | MIT OR Apache-2.0 |
-| regex-automata | 0.4.18 | MIT OR Apache-2.0 |
-| regex-syntax | 0.8.11 | MIT OR Apache-2.0 |
+| referencing | 0.65.0 | MIT |
+| regex | 1.13.2 | MIT OR Apache-2.0 |
+| regex-automata | 0.4.19 | MIT OR Apache-2.0 |
+| regex-syntax | 0.8.12 | MIT OR Apache-2.0 |
 | resvg | 0.47.0 | Apache-2.0 OR MIT |
 | rgb | 0.8.53 | MIT |
 | roxmltree | 0.20.0 | MIT OR Apache-2.0 |
 | roxmltree | 0.21.2 | MIT OR Apache-2.0 |
-| rust_xlsxwriter | 0.102.0 | MIT OR Apache-2.0 |
+| rust_xlsxwriter | 0.105.0 | MIT OR Apache-2.0 |
 | rustc-hash | 2.1.3 | Apache-2.0 OR MIT |
 | rustybuzz | 0.20.1 | MIT |
-| rxing | 0.9.3 | Apache-2.0 |
+| rxing | 0.9.4 | Apache-2.0 |
 | ryu | 1.0.23 | Apache-2.0 OR BSL-1.0 |
 | scopeguard | 1.2.0 | MIT OR Apache-2.0 |
-| serde | 1.0.229 | MIT OR Apache-2.0 |
-| serde_core | 1.0.229 | MIT OR Apache-2.0 |
-| serde_json | 1.0.154 | MIT OR Apache-2.0 |
+| serde | 1.0.230 | MIT OR Apache-2.0 |
+| serde_core | 1.0.230 | MIT OR Apache-2.0 |
+| serde_json | 1.0.157 | MIT OR Apache-2.0 |
 | serde_path_to_error | 0.1.20 | MIT OR Apache-2.0 |
 | serde_urlencoded | 0.7.1 | MIT/Apache-2.0 |
-| sha2 | 0.11.1 | MIT OR Apache-2.0 |
+| sha2 | 0.11.3 | MIT OR Apache-2.0 |
 | signal-hook-registry | 1.4.8 | MIT OR Apache-2.0 |
 | simd-adler32 | 0.3.10 | MIT |
 | simdutf8 | 0.1.5 | MIT OR Apache-2.0 |
@@ -244,10 +248,10 @@ Frontforge Report Server is proprietary software (see LICENSE). It ships the thi
 | subsetter | 0.2.6 | MIT OR Apache-2.0 |
 | svgtypes | 0.16.1 | Apache-2.0 OR MIT |
 | syn | 2.0.119 | MIT OR Apache-2.0 |
-| syn | 3.0.9 | MIT OR Apache-2.0 |
+| syn | 3.0.10 | MIT OR Apache-2.0 |
 | sync_wrapper | 1.0.2 | Apache-2.0 |
 | synstructure | 0.14.0 | MIT |
-| taffy | 0.15.1 | MIT |
+| taffy | 0.16.1 | MIT |
 | thiserror | 2.0.21 | MIT OR Apache-2.0 |
 | tiny-skia | 0.12.0 | BSD-3-Clause |
 | tiny-skia-path | 0.12.0 | BSD-3-Clause |
@@ -299,7 +303,7 @@ Frontforge Report Server is proprietary software (see LICENSE). It ships the thi
 | zeroize | 1.9.1 | Apache-2.0 OR MIT |
 | zerotrie | 0.2.5 | Unicode-3.0 |
 | zerovec | 0.11.9 | Unicode-3.0 |
-| zip | 9.5.1 | MIT |
+| zip | 9.9.0 | MIT |
 | zlib-rs | 0.6.8 | Zlib |
 | zmij | 1.0.23 | MIT |
 | zopfli | 0.8.4 | Apache-2.0 |
@@ -308,7 +312,7 @@ Frontforge Report Server is proprietary software (see LICENSE). It ships the thi
 
 ## Go modules
 
-63 components, linked into reportd on Linux, Windows or macOS.
+79 components, linked into reportd on Linux, Windows or macOS.
 
 | Name | Version | Licence |
 |---|---|---|
@@ -316,10 +320,12 @@ Frontforge Report Server is proprietary software (see LICENSE). It ships the thi
 | filippo.io/edwards25519 | v1.2.0 | BSD-3-Clause |
 | github.com/Microsoft/go-winio | v0.6.2 | MIT |
 | github.com/ProtonMail/go-crypto | v1.1.6 | BSD-3-Clause |
-| github.com/andybalholm/brotli | v1.2.8 | MIT |
+| github.com/andybalholm/brotli | v1.3.0 | MIT |
 | github.com/beevik/etree | v1.8.1 | BSD-2-Clause |
+| github.com/beorn7/perks | v1.0.1 | MIT |
+| github.com/cespare/xxhash/v2 | v2.3.0 | MIT |
 | github.com/cloudflare/circl | v1.6.5 | BSD-3-Clause |
-| github.com/coreos/go-oidc/v3 | v3.21.0 | Apache-2.0 |
+| github.com/coreos/go-oidc/v3 | v3.22.0 | Apache-2.0 |
 | github.com/crewjam/saml | v0.5.1 | BSD-2-Clause |
 | github.com/cyphar/filepath-securejoin | v0.6.1 | BSD-3-Clause AND MPL-2.0 |
 | github.com/dustin/go-humanize | v1.1.0 | MIT |
@@ -327,9 +333,11 @@ Frontforge Report Server is proprietary software (see LICENSE). It ships the thi
 | github.com/fxamacker/cbor/v2 | v2.10.0 | MIT |
 | github.com/go-git/gcfg | v1.5.1-0.20230307220236-3a3c6141e376 | BSD-3-Clause |
 | github.com/go-git/go-billy/v5 | v5.9.2 | Apache-2.0 |
-| github.com/go-git/go-git/v5 | v5.19.3 | Apache-2.0 |
+| github.com/go-git/go-git/v5 | v5.19.4 | Apache-2.0 |
 | github.com/go-jose/go-jose/v4 | v4.1.9 | Apache-2.0 |
-| github.com/go-sql-driver/mysql | v1.10.1 | MPL-2.0 |
+| github.com/go-logr/logr | v1.4.4 | Apache-2.0 |
+| github.com/go-logr/stdr | v1.2.2 | Apache-2.0 |
+| github.com/go-sql-driver/mysql | v1.11.0 | MPL-2.0 |
 | github.com/go-viper/mapstructure/v2 | v2.5.0 | MIT |
 | github.com/go-webauthn/webauthn | v0.18.2 | BSD-3-Clause |
 | github.com/go-webauthn/x | v0.3.1 | BSD-3-Clause AND ISC AND BSD-2-Clause |
@@ -341,17 +349,22 @@ Frontforge Report Server is proprietary software (see LICENSE). It ships the thi
 | github.com/google/uuid | v1.6.0 | BSD-3-Clause |
 | github.com/jackc/pgpassfile | v1.0.0 | MIT |
 | github.com/jackc/pgservicefile | v0.0.0-20240606120523-5a60cdf6a761 | MIT |
-| github.com/jackc/pgx/v5 | v5.12.0 | MIT |
+| github.com/jackc/pgx/v5 | v5.13.0 | MIT |
 | github.com/jackc/puddle/v2 | v2.2.3 | MIT |
 | github.com/jbenet/go-context | v0.0.0-20150711004518-d14ea06fba99 | MIT |
 | github.com/jonboulle/clockwork | v0.5.0 | Apache-2.0 |
 | github.com/kevinburke/ssh_config | v1.2.0 | MIT |
 | github.com/mattermost/xml-roundtrip-validator | v0.1.0 | Apache-2.0 |
 | github.com/mattn/go-isatty | v0.0.24 | MIT |
-| github.com/microsoft/go-mssqldb | v1.11.2 | BSD-3-Clause |
+| github.com/microsoft/go-mssqldb | v1.12.0 | BSD-3-Clause |
+| github.com/munnerz/goautoneg | v0.0.0-20191010083416-a7dc8b61c822 | BSD-3-Clause |
 | github.com/ncruces/go-strftime | v1.1.0 | MIT |
 | github.com/philhofer/fwd | v1.2.0 | MIT |
-| github.com/pjbgf/sha1cd | v0.7.0 | Apache-2.0 |
+| github.com/pjbgf/sha1cd | v0.8.0 | Apache-2.0 |
+| github.com/prometheus/client_golang | v1.25.0 | Apache-2.0 |
+| github.com/prometheus/client_model | v0.6.3 | Apache-2.0 |
+| github.com/prometheus/common | v0.72.0 | Apache-2.0 |
+| github.com/prometheus/procfs | v0.22.0 | Apache-2.0 |
 | github.com/remyoudompheng/bigfft | v0.0.0-20230129092748-24d4a6f8daec | BSD-3-Clause |
 | github.com/russellhaering/goxmldsig | v1.6.1 | Apache-2.0 |
 | github.com/sergi/go-diff | v1.3.2-0.20230802210424-5b0b94c5c0d3 | MIT |
@@ -360,91 +373,97 @@ Frontforge Report Server is proprietary software (see LICENSE). It ships the thi
 | github.com/tinylib/msgp | v1.6.4 | MIT AND BSD-3-Clause |
 | github.com/x448/float16 | v0.8.4 | MIT |
 | github.com/xanzy/ssh-agent | v0.3.3 | Apache-2.0 |
-| golang.org/x/crypto | v0.58.0 | BSD-3-Clause |
-| golang.org/x/image | v0.47.0 | BSD-3-Clause |
-| golang.org/x/net | v0.62.0 | BSD-3-Clause |
+| go.opentelemetry.io/auto/sdk | v1.2.2 | Apache-2.0 |
+| go.opentelemetry.io/otel | v1.48.0 | Apache-2.0 AND BSD-3-Clause |
+| go.opentelemetry.io/otel/log | v1.48.0 | Apache-2.0 AND BSD-3-Clause |
+| go.opentelemetry.io/otel/metric | v1.48.0 | Apache-2.0 AND BSD-3-Clause |
+| go.opentelemetry.io/otel/sdk | v1.48.0 | Apache-2.0 AND BSD-3-Clause |
+| go.opentelemetry.io/otel/trace | v1.48.0 | Apache-2.0 AND BSD-3-Clause |
+| golang.org/x/crypto | v0.60.0 | BSD-3-Clause |
+| golang.org/x/image | v0.48.0 | BSD-3-Clause |
+| golang.org/x/net | v0.64.0 | BSD-3-Clause |
 | golang.org/x/oauth2 | v0.38.0 | BSD-3-Clause |
 | golang.org/x/sync | v0.25.0 | BSD-3-Clause |
-| golang.org/x/sys | v0.50.0 | BSD-3-Clause |
-| golang.org/x/term | v0.47.0 | BSD-3-Clause |
-| golang.org/x/text | v0.43.0 | BSD-3-Clause |
+| golang.org/x/sys | v0.51.0 | BSD-3-Clause |
+| golang.org/x/term | v0.48.0 | BSD-3-Clause |
+| golang.org/x/text | v0.44.0 | BSD-3-Clause |
+| google.golang.org/protobuf | v1.36.12 | BSD-3-Clause |
 | gopkg.in/warnings.v0 | v0.1.2 | BSD-2-Clause |
 | gopkg.in/yaml.v3 | v3.0.1 | Apache-2.0 AND MIT |
-| modernc.org/libc | v1.79.0 | BSD-3-Clause AND MIT |
+| modernc.org/libc | v1.80.1 | BSD-3-Clause AND MIT |
 | modernc.org/mathutil | v1.7.1 | BSD-3-Clause |
 | modernc.org/memory | v1.12.1 | BSD-3-Clause |
-| modernc.org/sqlite | v1.61.1 | Apache-2.0 AND BSD-3-Clause AND MIT AND MPL-2.0 |
+| modernc.org/sqlite | v1.64.0 | Apache-2.0 AND BSD-3-Clause AND MIT AND MPL-2.0 |
 | rsc.io/qr | v0.2.0 | BSD-3-Clause |
 
 ## npm packages
 
-96 components, the production dependencies of the studio and the viewer (a superset of what their bundles include).
+92 components, the production dependencies of the studio and the viewer (a superset of what their bundles include).
 
 | Name | Version | Licence |
 |---|---|---|
-| @babel/helper-string-parser | 7.29.13 | MIT |
-| @babel/helper-string-parser | 8.0.8 | MIT |
-| @babel/helper-validator-identifier | 7.29.7 | MIT |
-| @babel/helper-validator-identifier | 8.0.6 | MIT |
-| @babel/parser | 7.29.13 | MIT |
-| @babel/parser | 8.0.8 | MIT |
-| @babel/types | 7.29.11 | MIT |
-| @babel/types | 8.0.8 | MIT |
-| @fontsource-variable/geist | 5.3.0 | OFL-1.1 |
-| @fontsource-variable/geist-mono | 5.3.0 | OFL-1.1 |
-| @fontsource-variable/public-sans | 5.3.0 | OFL-1.1 |
+| @babel/helper-string-parser | 7.29.17 | MIT |
+| @babel/helper-string-parser | 8.1.5 | MIT |
+| @babel/helper-validator-identifier | 7.29.17 | MIT |
+| @babel/helper-validator-identifier | 8.1.5 | MIT |
+| @babel/parser | 7.29.17 | MIT |
+| @babel/parser | 8.1.5 | MIT |
+| @babel/types | 7.29.17 | MIT |
+| @babel/types | 8.1.5 | MIT |
+| @fontsource-variable/geist | 5.3.1 | OFL-1.1 |
+| @fontsource-variable/geist-mono | 5.3.1 | OFL-1.1 |
+| @fontsource-variable/public-sans | 5.3.1 | OFL-1.1 |
 | @jridgewell/gen-mapping | 0.3.13 | MIT |
 | @jridgewell/remapping | 2.3.5 | MIT |
-| @jridgewell/resolve-uri | 3.1.2 | MIT |
+| @jridgewell/resolve-uri | 3.1.3 | MIT |
 | @jridgewell/sourcemap-codec | 1.6.0 | MIT |
 | @jridgewell/trace-mapping | 0.3.31 | MIT |
-| @oxc-project/types | 0.156.0 | MIT |
-| @rolldown/pluginutils | 1.0.1 | MIT |
-| @types/estree | 1.0.10 | MIT |
+| @oxc-project/types | 0.160.0 | MIT |
+| @rolldown/pluginutils | 1.1.1 | MIT |
+| @types/estree | 1.0.11 | MIT |
 | @types/estree | 1.0.9 | MIT |
-| @types/node | 22.20.5 | MIT |
 | @types/trusted-types | 2.0.7 | MIT |
+| @vscode/diff | 0.0.2-145 | MIT |
 | @vue-macros/common | 3.1.4 | MIT |
-| @vue/compiler-core | 3.5.45 | MIT |
-| @vue/compiler-dom | 3.5.45 | MIT |
-| @vue/compiler-sfc | 3.5.45 | MIT |
-| @vue/compiler-ssr | 3.5.45 | MIT |
+| @vue/compiler-core | 3.5.47 | MIT |
+| @vue/compiler-dom | 3.5.47 | MIT |
+| @vue/compiler-sfc | 3.5.47 | MIT |
+| @vue/compiler-ssr | 3.5.47 | MIT |
 | @vue/devtools-api | 8.2.1 | MIT |
 | @vue/devtools-kit | 8.2.1 | MIT |
 | @vue/devtools-shared | 8.2.1 | MIT |
-| @vue/reactivity | 3.5.45 | MIT |
-| @vue/runtime-core | 3.5.45 | MIT |
-| @vue/runtime-dom | 3.5.45 | MIT |
-| @vue/server-renderer | 3.5.45 | MIT |
-| @vue/shared | 3.5.45 | MIT |
+| @vue/reactivity | 3.5.47 | MIT |
+| @vue/runtime-core | 3.5.47 | MIT |
+| @vue/runtime-dom | 3.5.47 | MIT |
+| @vue/server-renderer | 3.5.47 | MIT |
+| @vue/shared | 3.5.47 | MIT |
 | acorn | 8.19.0 | MIT |
 | ast-kit | 2.2.0 | MIT |
-| ast-kit | 3.0.0 | MIT |
+| ast-kit | 3.0.1 | MIT |
 | ast-walker-scope | 0.10.0 | MIT |
 | birpc | 2.9.0 | MIT |
-| chokidar | 5.0.0 | MIT |
+| chokidar | 6.0.0 | MIT |
 | confbox | 0.1.8 | MIT |
 | confbox | 0.3.2 | MIT |
-| csstype | 3.2.3 | MIT |
-| detect-libc | 2.1.2 | Apache-2.0 |
-| dompurify | 3.4.17 | (MPL-2.0 OR Apache-2.0) |
+| csstype | 3.2.4 | MIT |
+| dompurify | 3.5.1 | (MPL-2.0 OR Apache-2.0) |
 | entities | 7.0.1 | BSD-2-Clause |
 | estree-walker | 2.0.2 | MIT |
 | estree-walker | 3.0.3 | MIT |
 | exsolve | 1.2.0 | MIT |
 | fdir | 6.5.0 | MIT |
 | hookable | 5.5.3 | MIT |
-| lightningcss | 1.33.0 | MPL-2.0 |
 | local-pkg | 1.2.1 | MIT |
+| local-pkg | 2.0.0 | MIT |
 | magic-string | 0.30.21 | MIT |
 | magic-string | 1.4.5 | MIT |
 | magic-string-ast | 1.0.3 | MIT |
 | marked | 14.0.0 | MIT |
 | mlly | 1.8.2 | MIT |
-| monaco-editor | 0.57.0 | MIT |
-| muggle-string | 0.4.1 | MIT |
+| monaco-editor | 0.58.0 | MIT |
+| muggle-string | 1.0.6 | MIT |
 | nanoid | 3.3.20 | MIT |
-| nostics | 1.3.0 | MIT |
+| nostics | 1.4.0 | MIT |
 | orderedmap | 2.1.1 | MIT |
 | pathe | 2.0.3 | MIT |
 | perfect-debounce | 2.1.0 | MIT |
@@ -452,32 +471,29 @@ Frontforge Report Server is proprietary software (see LICENSE). It ships the thi
 | picomatch | 4.0.7 | MIT |
 | pkg-types | 1.3.1 | MIT |
 | pkg-types | 2.4.0 | MIT |
-| postcss | 8.5.32 | MIT |
+| postcss | 8.5.34 | MIT |
 | prosemirror-commands | 1.7.2 | MIT |
 | prosemirror-keymap | 1.2.3 | MIT |
-| prosemirror-model | 1.25.12 | MIT |
+| prosemirror-model | 1.25.13 | MIT |
 | prosemirror-state | 1.4.4 | MIT |
-| prosemirror-transform | 1.12.2 | MIT |
 | prosemirror-transform | 1.12.5 | MIT |
+| prosemirror-transform | 1.12.8 | MIT |
 | prosemirror-view | 1.42.9 | MIT |
 | quansync | 0.2.11 | MIT |
+| quansync | 1.0.0 | MIT |
 | readdirp | 5.1.1 | MIT |
-| rolldown | 1.2.16 | MIT |
+| rolldown | 1.3.4 | MIT |
 | rollup | 4.64.7 | MIT |
 | scule | 1.3.0 | MIT |
-| source-map-js | 1.2.2 | BSD-3-Clause |
+| source-map-js | 1.3.0 | BSD-3-Clause |
 | tinyglobby | 0.2.17 | MIT |
-| typescript | 6.0.3 | Apache-2.0 |
 | ufo | 1.6.4 | MIT |
-| undici-types | 6.21.0 | MIT |
 | unplugin | 3.7.0 | MIT |
 | unplugin-utils | 0.3.2 | MIT |
-| vite | 8.3.6 | MIT |
-| vue | 3.5.45 | MIT |
-| vue-router | 5.4.0 | MIT |
+| vue | 3.5.47 | MIT |
+| vue-router | 5.6.1 | MIT |
 | w3c-keyname | 2.2.8 | MIT |
 | webpack-virtual-modules | 0.6.2 | MIT |
-| yaml | 2.9.1 | ISC |
 
 ## Fonts
 
@@ -488,13 +504,13 @@ Frontforge Report Server is proprietary software (see LICENSE). It ships the thi
 | Ahem | Ahem.ttf | CC0-1.0 |
 | Arimo | Arimo-Italic-Variable.ttf | OFL-1.1 |
 | Arimo | Arimo-Variable.ttf | OFL-1.1 |
-| Noto Sans | NotoSans-Bold.ttf | OFL-1.1 |
-| Noto Sans | NotoSans-BoldItalic.ttf | OFL-1.1 |
-| Noto Sans | NotoSans-Italic.ttf | OFL-1.1 |
-| Noto Sans | NotoSans-Regular.ttf | OFL-1.1 |
-| Noto Sans Arabic | NotoSansArabic-Bold.ttf | OFL-1.1 |
-| Noto Sans Arabic | NotoSansArabic-Regular.ttf | OFL-1.1 |
-| Noto Sans Mono | NotoSansMono-Regular.ttf | OFL-1.1 |
+| Noto Sans | NotoSans-Italic-Variable.ttf | OFL-1.1 |
+| Noto Sans | NotoSans-Variable.ttf | OFL-1.1 |
+| Noto Sans Arabic | NotoSansArabic-Variable.ttf | OFL-1.1 |
+| Noto Sans Devanagari | NotoSansDevanagari-Variable.ttf | OFL-1.1 |
+| Noto Sans Mono | NotoSansMono-Variable.ttf | OFL-1.1 |
+| Noto Sans Thai | NotoSansThai-Variable.ttf | OFL-1.1 |
+| OCR-B | OCRB-Regular.ttf | LicenseRef-OCR-B |
 
 ## Secret plugins
 
@@ -506,43 +522,41 @@ Our secret plugins are programs of their own, in the image's `/app/plugins` and 
 
 | Name | Version | Licence |
 |---|---|---|
-| github.com/aws/aws-sdk-go-v2 | v1.47.8 | Apache-2.0 |
-| github.com/aws/aws-sdk-go-v2/config | v1.33.16 | Apache-2.0 |
-| github.com/aws/aws-sdk-go-v2/credentials | v1.20.16 | Apache-2.0 |
-| github.com/aws/aws-sdk-go-v2/feature/ec2/imds | v1.20.8 | Apache-2.0 |
-| github.com/aws/aws-sdk-go-v2/internal/configsources | v1.5.11 | Apache-2.0 |
-| github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 | v2.8.11 | Apache-2.0 |
-| github.com/aws/aws-sdk-go-v2/internal/v4a | v1.5.11 | Apache-2.0 |
-| github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding | v1.13.24 | Apache-2.0 |
-| github.com/aws/aws-sdk-go-v2/service/internal/presigned-url | v1.14.11 | Apache-2.0 |
-| github.com/aws/aws-sdk-go-v2/service/secretsmanager | v1.50.11 | Apache-2.0 |
-| github.com/aws/aws-sdk-go-v2/service/signin | v1.12.4 | Apache-2.0 |
-| github.com/aws/aws-sdk-go-v2/service/sso | v1.39.4 | Apache-2.0 |
-| github.com/aws/aws-sdk-go-v2/service/ssooidc | v1.44.4 | Apache-2.0 |
-| github.com/aws/aws-sdk-go-v2/service/sts | v1.51.9 | Apache-2.0 |
-| github.com/aws/smithy-go | v1.28.8 | Apache-2.0 |
+| github.com/aws/aws-sdk-go-v2 | v1.49.0 | Apache-2.0 |
+| github.com/aws/aws-sdk-go-v2/config | v1.33.27 | Apache-2.0 |
+| github.com/aws/aws-sdk-go-v2/credentials | v1.21.8 | Apache-2.0 |
+| github.com/aws/aws-sdk-go-v2/feature/ec2/imds | v1.20.12 | Apache-2.0 |
+| github.com/aws/aws-sdk-go-v2/internal/configsources | v1.5.15 | Apache-2.0 |
+| github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 | v2.8.15 | Apache-2.0 |
+| github.com/aws/aws-sdk-go-v2/internal/v4a | v1.5.15 | Apache-2.0 |
+| github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding | v1.13.27 | Apache-2.0 |
+| github.com/aws/aws-sdk-go-v2/service/internal/presigned-url | v1.14.15 | Apache-2.0 |
+| github.com/aws/aws-sdk-go-v2/service/secretsmanager | v1.51.3 | Apache-2.0 |
+| github.com/aws/aws-sdk-go-v2/service/signin | v1.14.3 | Apache-2.0 |
+| github.com/aws/aws-sdk-go-v2/service/sso | v1.39.8 | Apache-2.0 |
+| github.com/aws/aws-sdk-go-v2/service/ssooidc | v1.44.8 | Apache-2.0 |
+| github.com/aws/aws-sdk-go-v2/service/sts | v1.55.0 | Apache-2.0 |
+| github.com/aws/smithy-go | v1.28.13 | Apache-2.0 |
 
 ### reportd-secret-azure
 
-15 components, the Go modules linked into it on Linux, Windows or macOS.
+13 components, the Go modules linked into it on Linux, Windows or macOS.
 
 | Name | Version | Licence |
 |---|---|---|
-| github.com/Azure/azure-sdk-for-go/sdk/azcore | v1.24.0 | MIT |
+| github.com/Azure/azure-sdk-for-go/sdk/azcore | v1.24.1 | MIT |
 | github.com/Azure/azure-sdk-for-go/sdk/azidentity | v1.15.0 | MIT |
-| github.com/Azure/azure-sdk-for-go/sdk/internal | v1.13.0 | MIT |
+| github.com/Azure/azure-sdk-for-go/sdk/internal | v1.13.1 | MIT |
 | github.com/Azure/azure-sdk-for-go/sdk/security/keyvault/azsecrets | v1.5.1 | MIT |
 | github.com/Azure/azure-sdk-for-go/sdk/security/keyvault/internal | v1.2.0 | MIT |
 | github.com/AzureAD/microsoft-authentication-library-for-go | v1.10.1 | MIT |
-| github.com/golang-jwt/jwt/v5 | v5.3.1 | MIT |
+| github.com/golang-jwt/jwt/v5 | v5.4.0 | MIT |
 | github.com/google/uuid | v1.6.0 | BSD-3-Clause |
 | github.com/kylelemons/godebug | v1.1.0 | Apache-2.0 |
 | github.com/pkg/browser | v0.0.0-20240102092130-5ac0b6a4141c | BSD-2-Clause |
-| golang.org/x/crypto | v0.58.0 | BSD-3-Clause |
-| golang.org/x/net | v0.62.0 | BSD-3-Clause |
+| golang.org/x/crypto | v0.60.0 | BSD-3-Clause |
 | golang.org/x/sync | v0.25.0 | BSD-3-Clause |
-| golang.org/x/sys | v0.50.0 | BSD-3-Clause |
-| golang.org/x/text | v0.43.0 | BSD-3-Clause |
+| golang.org/x/sys | v0.51.0 | BSD-3-Clause |
 
 ### reportd-secret-vault
 
@@ -565,8 +579,8 @@ Our secret plugins are programs of their own, in the image's `/app/plugins` and 
 | github.com/mitchellh/go-homedir | v1.1.0 | MIT |
 | github.com/mitchellh/mapstructure | v1.5.0 | MIT |
 | github.com/ryanuber/go-glob | v1.0.0 | MIT |
-| golang.org/x/net | v0.62.0 | BSD-3-Clause |
-| golang.org/x/text | v0.43.0 | BSD-3-Clause |
+| golang.org/x/net | v0.64.0 | BSD-3-Clause |
+| golang.org/x/text | v0.44.0 | BSD-3-Clause |
 | golang.org/x/time | v0.12.0 | BSD-3-Clause |
 
 ## The image's system packages
@@ -575,15 +589,15 @@ The container image is built on `gcr.io/distroless/cc-debian13`, which carries t
 
 | Name | Version | Licences | Source package |
 |---|---|---|---|
-| base-files | 13.8+deb13u7 | GPL-2.0-only, GPL-2.0-or-later, verbatim | base-files 13.8+deb13u7 |
+| base-files | 13.8+deb13u8 | GPL-2.0-only, GPL-2.0-or-later, verbatim | base-files 13.8+deb13u8 |
 | ca-certificates | 20250419+deb13u1 | GPL-2.0-only, GPL-2.0-or-later, MPL-2.0 | ca-certificates 20250419+deb13u1 |
 | gcc-14-base | 14.2.0-19 | GPL-3.0-or-later WITH GCC-exception-3.1, GPL-3.0-or-later | gcc-14 14.2.0-19 |
-| libc6 | 2.41-12+deb13u4 | BSD-2-Clause, BSL-1.0, FSFAP, GPL-2.0-only, GPL-2.0-or-later, GPL-3.0-only, GPL-3.0-or-later, ISC, LGPL-2.0-only, LGPL-2.0-or-later, LGPL-2.1-only, LGPL-2.1-or-later, LGPL-3.0-only, LGPL-3.0-or-later, SunPro, Unicode-DFS-2016, BSD-3-clause-Berkeley, BSD-3-clause-Carnegie, BSD-3-clause-Oracle, BSD-3-clause-WIDE, BSD-like-Spencer, CORE-MATH, Carnegie, DEC, GPL-2+-with-link-exception, IBM, Inner-Net, LGPL-2.1+-with-link-exception, MIT-like-Lord, PCRE, Univ-Coimbra, public-domain | glibc 2.41-12+deb13u4 |
+| libc6 | 2.41-12+deb13u6 | BSD-2-Clause, BSL-1.0, FSFAP, GPL-2.0-only, GPL-2.0-or-later, GPL-3.0-only, GPL-3.0-or-later, ISC, LGPL-2.0-only, LGPL-2.0-or-later, LGPL-2.1-only, LGPL-2.1-or-later, LGPL-3.0-only, LGPL-3.0-or-later, SunPro, Unicode-DFS-2016, BSD-3-clause-Berkeley, BSD-3-clause-Carnegie, BSD-3-clause-Oracle, BSD-3-clause-WIDE, BSD-like-Spencer, CORE-MATH, Carnegie, DEC, GPL-2+-with-link-exception, IBM, Inner-Net, LGPL-2.1+-with-link-exception, MIT-like-Lord, PCRE, Univ-Coimbra, public-domain | glibc 2.41-12+deb13u6 |
 | libgcc-s1 | 14.2.0-19 | GPL-3.0-or-later WITH GCC-exception-3.1, GPL-3.0-or-later | gcc-14 14.2.0-19 |
 | libgomp1 | 14.2.0-19 | GPL-3.0-or-later WITH GCC-exception-3.1, GPL-3.0-or-later | gcc-14 14.2.0-19 |
-| libssl3t64 | 3.5.7-1~deb13u3 | Apache-2.0, GPL-1.0-only, GPL-1.0-or-later, Artistic | openssl 3.5.7-1~deb13u3 |
+| libssl3t64 | 3.5.10-1~deb13u1 | Apache-2.0, GPL-1.0-only, GPL-1.0-or-later, Artistic | openssl 3.5.10-1~deb13u1 |
 | libstdc++6 | 14.2.0-19 | GPL-3.0-or-later WITH GCC-exception-3.1, GPL-3.0-or-later | gcc-14 14.2.0-19 |
-| libzstd1 | 1.5.7+dfsg-1 | BSD-3-Clause, GPL-2.0-only, Zlib, Expat | libzstd 1.5.7+dfsg-1 |
+| libzstd1 | 1.5.7+dfsg-1+deb13u1 | BSD-3-Clause, GPL-2.0-only, Zlib, Expat | libzstd 1.5.7+dfsg-1+deb13u1 |
 | media-types | 13.0.0 | ad-hoc | media-types 13.0.0 |
 | netbase | 6.5 | GPL-2.0-only | netbase 6.5 |
 | tzdata | 2026f-0+deb13u1 | public-domain | tzdata 2026f-0+deb13u1 |

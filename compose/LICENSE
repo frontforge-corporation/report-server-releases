@@ -1,6 +1,6 @@
 # Frontforge Report Server Community Licence
 
-Version 1.2 · 1 November 2026
+Version 1.3 · Draft for legal review · 22 December 2026
 
 These terms are an agreement between you and Frontforge Pty Ltd (ABN 80 600 354 283, ACN 600 354 283) of Brisbane, Queensland, Australia, "Frontforge", "we" or "us". "You" means the person who accepts them, and the organisation they accept them for. If you accept for an organisation, you confirm you may bind it.
 
@@ -22,9 +22,11 @@ You may make the copies you need to do that: on your own servers, in your own pr
 
 ## 3. The Community limits
 
-The Community limits are the ones set in the release of the software you use. For this release, the Community edition allows 5 templates, 1 sub-report per template and 3 designer seats, and the features the software makes available with a Community licence. The software enforces those limits.
+The Community limits are the ones set in the release of the software you use. For this release, the Community edition allows 10 templates, 1 sub-report per template, 2 environments and 3 designer seats, and the features the software makes available with a Community licence. The software enforces those limits.
 
 A "designer seat" is one named user who can design or edit templates in the studio.
+
+An "environment" is a stage you publish templates to in the software, such as development or production.
 
 A licence for a paid edition lifts the Community limits. A paid edition is used under its own agreement with us, not under these terms.
 

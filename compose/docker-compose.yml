@@ -14,10 +14,14 @@ name: report-forge
 
 services:
   reportd:
-    image: ${REPORTD_IMAGE:-ghcr.io/frontforge-corporation/report-server:0.10.0}
+    image: ${REPORTD_IMAGE:-ghcr.io/frontforge-corporation/report-server:1.0.0-rc.1}
     restart: unless-stopped
     ports:
       - "${REPORTD_PORT:-43123}:43123"
+      # reportd's own figures for Prometheus (docs/operations/metrics.md):
+      # set REPORTD_METRICS_LISTEN=0.0.0.0:43125 in .env and uncomment this,
+      # which publishes them on this machine's loopback address only.
+      # - "127.0.0.1:${REPORTD_METRICS_PORT:-43125}:43125"
     # Passed on only when set (in .env or the shell): the setup wizard asks
     # for what isn't.
     environment:
@@ -25,6 +29,10 @@ services:
       - REPORTD_LOGGING_FORMAT
       - REPORTD_LOGGING_LEVEL
       - REPORTD_UPDATES_CHECK
+      - REPORTD_METRICS_LISTEN
+      - REPORTD_METRICS_TOKEN
+      - REPORTD_TRACING_ENDPOINT
+      - REPORTD_TRACING_SAMPLEPERCENT
     volumes:
       - data:/data
     # The image's own health check: reportd healthcheck (GET /livez).
@@ -35,6 +43,14 @@ services:
       - /tmp
     cap_drop: [ALL]
     security_opt: [no-new-privileges:true]
+    # A memory limit keeps a render from taking the whole machine. renderd
+    # reads it and leaves 192 MiB of it to reportd: its cap is the rest less
+    # 32 MiB and a sixth, and past 85% of the cap new renders wait. Its
+    # render budget is the limit less a quarter, and never over the cap:
+    # 666 MiB under 1g. Each render stops at 1 GiB on its own
+    # (rfml.limits.memoryMB), or at the cap where that is lower, so allow
+    # at least 2g.
+    # mem_limit: 4g
 
 volumes:
   data:

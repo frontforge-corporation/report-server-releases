@@ -52,7 +52,7 @@ Pre-releases (a version with a `-`, such as `0.10.0-rc.1`) are for trying out: t
 
 ## The example gallery
 
-`examples/` holds the examples the studio offers under "Start from an example": bills, letters, documentation and internal business documents of three made-up organisations, each a folder of RFML, sample data, schemas, tests and images. `gallery/` is built from it, an `index.json` and a `.zip` per example, and every install reads it from `main`, at most once an hour. An example that needs a newer report language than an install has is left out of its list, so new examples never break older installs.
+`examples/` holds the examples the studio offers under "Start from an example": bills, letters, documentation and internal business documents of three made-up organisations, each a folder of RFML, sample data, schemas, tests and images. `gallery/` is built from it, an `index.json` and a `.zip` per example, and every install reads it from `main`, at most once an hour. An example that needs a newer report language than an install has is marked as needing a newer Report Server, and a copy of it is refused, so new examples never break older installs.
 
 The examples are dedicated to the public domain under CC0 1.0 Universal (`examples/LICENSE.md`): copy, change and use them for anything, commercial use included, with no credit needed. CC0 covers the examples only, not Frontforge Report Server.
 

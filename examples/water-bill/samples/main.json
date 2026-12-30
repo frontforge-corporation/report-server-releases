@@ -1,8 +1,7 @@
 {
   "customer": {
     "name": "Priya and Daniel Hartley",
-    "addressLines": ["27 Heron Street", "WEIRTON HEIGHTS QLD 4996"],
-    "dpid": "39549554"
+    "addressLines": ["27 Heron Street", "WEIRTON HEIGHTS QLD 4996"]
   },
   "account": {
     "number": "2045 7781 30",

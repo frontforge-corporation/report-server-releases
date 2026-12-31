@@ -6,7 +6,7 @@ Node runs the `.ts` files as they are, by stripping the types, so there is no bu
 
 ## Prerequisites
 
-- Node.js 22.18 or later.
+- Node.js 26.15.1 or later.
 - A Frontforge Report Server, an API key and the published template, as [the samples' README](../README.md#before-you-run-one) says.
 
 ## Run it

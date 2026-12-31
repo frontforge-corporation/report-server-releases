@@ -22,9 +22,11 @@ You may make the copies you need to do that: on your own servers, in your own pr
 
 ## 3. The Community limits
 
-The Community limits are the ones set in the release of the software you use. For this release, the Community edition allows 5 templates, 1 sub-report per template and 3 designer seats, and the features the software makes available with a Community licence. The software enforces those limits.
+The Community limits are the ones set in the release of the software you use. For this release, the Community edition allows 10 templates, 1 sub-report per template, 2 environments and 3 designer seats, and the features the software makes available with a Community licence. The software enforces those limits.
 
 A "designer seat" is one named user who can design or edit templates in the studio.
+
+An "environment" is a stage you publish templates to in the software, such as development or production.
 
 A licence for a paid edition lifts the Community limits. A paid edition is used under its own agreement with us, not under these terms.
 

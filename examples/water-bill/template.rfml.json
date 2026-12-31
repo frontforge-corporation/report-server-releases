@@ -1,6 +1,6 @@
 {
-  "$schema": "https://docs.frontforge.com/schema/rfml/0.1.json",
-  "rfml": "0.1",
+  "$schema": "https://docs.frontforge.com/schema/rfml/0.4.json",
+  "rfml": "0.4",
   "id": "water-bill",
   "meta": {
     "title": "Water bill",
@@ -653,6 +653,17 @@
                   "content": "{{ line }}"
                 }
               ]
+            },
+            {
+              "type": "barcode",
+              "id": "address-barcode",
+              "if": "!IsBlank(data.main.customer.dpid)",
+              "style": {
+                "margin-top": "2mm"
+              },
+              "symbology": "auspost",
+              "value": "data.main.customer.dpid",
+              "decorative": true
             }
           ]
         },
